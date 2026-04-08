@@ -1,0 +1,313 @@
+digraph Automaton {
+  rankdir=LR;
+  node [shape=box];
+  s0 [label="I0\nARTICLE -> • la , grammaire
+ARTICLE -> • la , parseur
+ARTICLE -> • le , grammaire
+ARTICLE -> • le , parseur
+GROUPE_NOMINAL -> • ARTICLE NOM_COMMUN , analyse
+GROUPE_NOMINAL -> • ARTICLE NOM_COMMUN , code
+GROUPE_NOMINAL -> • ARTICLE NOM_COMMUN , pense
+NOM_PROPRE -> • Billal , analyse
+NOM_PROPRE -> • Billal , code
+NOM_PROPRE -> • Billal , pense
+NOM_PROPRE -> • Meriam , analyse
+NOM_PROPRE -> • Meriam , code
+NOM_PROPRE -> • Meriam , pense
+PHRASE -> • SUJET VERBE COMPLEMENT , $
+PHRASE -> • SUJET VERBE SUB PHRASE , $
+PRONOM -> • moi , analyse
+PRONOM -> • moi , code
+PRONOM -> • moi , pense
+PRONOM -> • toi , analyse
+PRONOM -> • toi , code
+PRONOM -> • toi , pense
+SUJET -> • GROUPE_NOMINAL , analyse
+SUJET -> • GROUPE_NOMINAL , code
+SUJET -> • GROUPE_NOMINAL , pense
+SUJET -> • NOM_PROPRE , analyse
+SUJET -> • NOM_PROPRE , code
+SUJET -> • NOM_PROPRE , pense
+SUJET -> • PRONOM , analyse
+SUJET -> • PRONOM , code
+SUJET -> • PRONOM , pense
+TOUT -> • PHRASE , $
+TOUT' -> • TOUT , $"];
+  s1 [label="I1\nNOM_PROPRE -> Billal • , analyse
+NOM_PROPRE -> Billal • , code
+NOM_PROPRE -> Billal • , pense"];
+  s2 [label="I2\nNOM_PROPRE -> Meriam • , analyse
+NOM_PROPRE -> Meriam • , code
+NOM_PROPRE -> Meriam • , pense"];
+  s3 [label="I3\nARTICLE -> le • , grammaire
+ARTICLE -> le • , parseur"];
+  s4 [label="I4\nARTICLE -> la • , grammaire
+ARTICLE -> la • , parseur"];
+  s5 [label="I5\nPRONOM -> toi • , analyse
+PRONOM -> toi • , code
+PRONOM -> toi • , pense"];
+  s6 [label="I6\nPRONOM -> moi • , analyse
+PRONOM -> moi • , code
+PRONOM -> moi • , pense"];
+  s7 [label="I7\nTOUT' -> TOUT • , $"];
+  s8 [label="I8\nTOUT -> PHRASE • , $"];
+  s9 [label="I9\nPHRASE -> SUJET • VERBE COMPLEMENT , $
+PHRASE -> SUJET • VERBE SUB PHRASE , $
+VERBE -> • analyse , Billal
+VERBE -> • analyse , Meriam
+VERBE -> • analyse , a
+VERBE -> • analyse , avec
+VERBE -> • analyse , la
+VERBE -> • analyse , le
+VERBE -> • analyse , moi
+VERBE -> • analyse , que
+VERBE -> • analyse , toi
+VERBE -> • code , Billal
+VERBE -> • code , Meriam
+VERBE -> • code , a
+VERBE -> • code , avec
+VERBE -> • code , la
+VERBE -> • code , le
+VERBE -> • code , moi
+VERBE -> • code , que
+VERBE -> • code , toi
+VERBE -> • pense , Billal
+VERBE -> • pense , Meriam
+VERBE -> • pense , a
+VERBE -> • pense , avec
+VERBE -> • pense , la
+VERBE -> • pense , le
+VERBE -> • pense , moi
+VERBE -> • pense , que
+VERBE -> • pense , toi"];
+  s10 [label="I10\nSUJET -> NOM_PROPRE • , analyse
+SUJET -> NOM_PROPRE • , code
+SUJET -> NOM_PROPRE • , pense"];
+  s11 [label="I11\nSUJET -> GROUPE_NOMINAL • , analyse
+SUJET -> GROUPE_NOMINAL • , code
+SUJET -> GROUPE_NOMINAL • , pense"];
+  s12 [label="I12\nGROUPE_NOMINAL -> ARTICLE • NOM_COMMUN , analyse
+GROUPE_NOMINAL -> ARTICLE • NOM_COMMUN , code
+GROUPE_NOMINAL -> ARTICLE • NOM_COMMUN , pense
+NOM_COMMUN -> • grammaire , analyse
+NOM_COMMUN -> • grammaire , code
+NOM_COMMUN -> • grammaire , pense
+NOM_COMMUN -> • parseur , analyse
+NOM_COMMUN -> • parseur , code
+NOM_COMMUN -> • parseur , pense"];
+  s13 [label="I13\nSUJET -> PRONOM • , analyse
+SUJET -> PRONOM • , code
+SUJET -> PRONOM • , pense"];
+  s14 [label="I14\nVERBE -> code • , Billal
+VERBE -> code • , Meriam
+VERBE -> code • , a
+VERBE -> code • , avec
+VERBE -> code • , la
+VERBE -> code • , le
+VERBE -> code • , moi
+VERBE -> code • , que
+VERBE -> code • , toi"];
+  s15 [label="I15\nVERBE -> pense • , Billal
+VERBE -> pense • , Meriam
+VERBE -> pense • , a
+VERBE -> pense • , avec
+VERBE -> pense • , la
+VERBE -> pense • , le
+VERBE -> pense • , moi
+VERBE -> pense • , que
+VERBE -> pense • , toi"];
+  s16 [label="I16\nVERBE -> analyse • , Billal
+VERBE -> analyse • , Meriam
+VERBE -> analyse • , a
+VERBE -> analyse • , avec
+VERBE -> analyse • , la
+VERBE -> analyse • , le
+VERBE -> analyse • , moi
+VERBE -> analyse • , que
+VERBE -> analyse • , toi"];
+  s17 [label="I17\nARTICLE -> • la , grammaire
+ARTICLE -> • la , parseur
+ARTICLE -> • le , grammaire
+ARTICLE -> • le , parseur
+COMPLEMENT -> • PREP SUJET , $
+COMPLEMENT -> • SUJET , $
+GROUPE_NOMINAL -> • ARTICLE NOM_COMMUN , $
+NOM_PROPRE -> • Billal , $
+NOM_PROPRE -> • Meriam , $
+PHRASE -> SUJET VERBE • COMPLEMENT , $
+PHRASE -> SUJET VERBE • SUB PHRASE , $
+PREP -> • a , Billal
+PREP -> • a , Meriam
+PREP -> • a , la
+PREP -> • a , le
+PREP -> • a , moi
+PREP -> • a , toi
+PREP -> • avec , Billal
+PREP -> • avec , Meriam
+PREP -> • avec , la
+PREP -> • avec , le
+PREP -> • avec , moi
+PREP -> • avec , toi
+PRONOM -> • moi , $
+PRONOM -> • toi , $
+SUB -> • que , Billal
+SUB -> • que , Meriam
+SUB -> • que , la
+SUB -> • que , le
+SUB -> • que , moi
+SUB -> • que , toi
+SUJET -> • GROUPE_NOMINAL , $
+SUJET -> • NOM_PROPRE , $
+SUJET -> • PRONOM , $"];
+  s18 [label="I18\nNOM_COMMUN -> parseur • , analyse
+NOM_COMMUN -> parseur • , code
+NOM_COMMUN -> parseur • , pense"];
+  s19 [label="I19\nNOM_COMMUN -> grammaire • , analyse
+NOM_COMMUN -> grammaire • , code
+NOM_COMMUN -> grammaire • , pense"];
+  s20 [label="I20\nGROUPE_NOMINAL -> ARTICLE NOM_COMMUN • , analyse
+GROUPE_NOMINAL -> ARTICLE NOM_COMMUN • , code
+GROUPE_NOMINAL -> ARTICLE NOM_COMMUN • , pense"];
+  s21 [label="I21\nNOM_PROPRE -> Billal • , $"];
+  s22 [label="I22\nNOM_PROPRE -> Meriam • , $"];
+  s23 [label="I23\nSUB -> que • , Billal
+SUB -> que • , Meriam
+SUB -> que • , la
+SUB -> que • , le
+SUB -> que • , moi
+SUB -> que • , toi"];
+  s24 [label="I24\nPREP -> avec • , Billal
+PREP -> avec • , Meriam
+PREP -> avec • , la
+PREP -> avec • , le
+PREP -> avec • , moi
+PREP -> avec • , toi"];
+  s25 [label="I25\nPREP -> a • , Billal
+PREP -> a • , Meriam
+PREP -> a • , la
+PREP -> a • , le
+PREP -> a • , moi
+PREP -> a • , toi"];
+  s26 [label="I26\nPRONOM -> toi • , $"];
+  s27 [label="I27\nPRONOM -> moi • , $"];
+  s28 [label="I28\nCOMPLEMENT -> SUJET • , $"];
+  s29 [label="I29\nPHRASE -> SUJET VERBE COMPLEMENT • , $"];
+  s30 [label="I30\nSUJET -> NOM_PROPRE • , $"];
+  s31 [label="I31\nSUJET -> GROUPE_NOMINAL • , $"];
+  s32 [label="I32\nGROUPE_NOMINAL -> ARTICLE • NOM_COMMUN , $
+NOM_COMMUN -> • grammaire , $
+NOM_COMMUN -> • parseur , $"];
+  s33 [label="I33\nARTICLE -> • la , grammaire
+ARTICLE -> • la , parseur
+ARTICLE -> • le , grammaire
+ARTICLE -> • le , parseur
+GROUPE_NOMINAL -> • ARTICLE NOM_COMMUN , analyse
+GROUPE_NOMINAL -> • ARTICLE NOM_COMMUN , code
+GROUPE_NOMINAL -> • ARTICLE NOM_COMMUN , pense
+NOM_PROPRE -> • Billal , analyse
+NOM_PROPRE -> • Billal , code
+NOM_PROPRE -> • Billal , pense
+NOM_PROPRE -> • Meriam , analyse
+NOM_PROPRE -> • Meriam , code
+NOM_PROPRE -> • Meriam , pense
+PHRASE -> SUJET VERBE SUB • PHRASE , $
+PHRASE -> • SUJET VERBE COMPLEMENT , $
+PHRASE -> • SUJET VERBE SUB PHRASE , $
+PRONOM -> • moi , analyse
+PRONOM -> • moi , code
+PRONOM -> • moi , pense
+PRONOM -> • toi , analyse
+PRONOM -> • toi , code
+PRONOM -> • toi , pense
+SUJET -> • GROUPE_NOMINAL , analyse
+SUJET -> • GROUPE_NOMINAL , code
+SUJET -> • GROUPE_NOMINAL , pense
+SUJET -> • NOM_PROPRE , analyse
+SUJET -> • NOM_PROPRE , code
+SUJET -> • NOM_PROPRE , pense
+SUJET -> • PRONOM , analyse
+SUJET -> • PRONOM , code
+SUJET -> • PRONOM , pense"];
+  s34 [label="I34\nARTICLE -> • la , grammaire
+ARTICLE -> • la , parseur
+ARTICLE -> • le , grammaire
+ARTICLE -> • le , parseur
+COMPLEMENT -> PREP • SUJET , $
+GROUPE_NOMINAL -> • ARTICLE NOM_COMMUN , $
+NOM_PROPRE -> • Billal , $
+NOM_PROPRE -> • Meriam , $
+PRONOM -> • moi , $
+PRONOM -> • toi , $
+SUJET -> • GROUPE_NOMINAL , $
+SUJET -> • NOM_PROPRE , $
+SUJET -> • PRONOM , $"];
+  s35 [label="I35\nSUJET -> PRONOM • , $"];
+  s36 [label="I36\nNOM_COMMUN -> parseur • , $"];
+  s37 [label="I37\nNOM_COMMUN -> grammaire • , $"];
+  s38 [label="I38\nGROUPE_NOMINAL -> ARTICLE NOM_COMMUN • , $"];
+  s39 [label="I39\nPHRASE -> SUJET VERBE SUB PHRASE • , $"];
+  s40 [label="I40\nCOMPLEMENT -> PREP SUJET • , $"];
+  s0 -> s1 [label="Billal"];
+  s0 -> s2 [label="Meriam"];
+  s0 -> s3 [label="le"];
+  s0 -> s4 [label="la"];
+  s0 -> s5 [label="toi"];
+  s0 -> s6 [label="moi"];
+  s0 -> s7 [label="TOUT"];
+  s0 -> s8 [label="PHRASE"];
+  s0 -> s9 [label="SUJET"];
+  s0 -> s10 [label="NOM_PROPRE"];
+  s0 -> s11 [label="GROUPE_NOMINAL"];
+  s0 -> s12 [label="ARTICLE"];
+  s0 -> s13 [label="PRONOM"];
+  s9 -> s14 [label="code"];
+  s9 -> s15 [label="pense"];
+  s9 -> s16 [label="analyse"];
+  s9 -> s17 [label="VERBE"];
+  s12 -> s18 [label="parseur"];
+  s12 -> s19 [label="grammaire"];
+  s12 -> s20 [label="NOM_COMMUN"];
+  s17 -> s21 [label="Billal"];
+  s17 -> s22 [label="Meriam"];
+  s17 -> s3 [label="le"];
+  s17 -> s4 [label="la"];
+  s17 -> s23 [label="que"];
+  s17 -> s24 [label="avec"];
+  s17 -> s25 [label="a"];
+  s17 -> s26 [label="toi"];
+  s17 -> s27 [label="moi"];
+  s17 -> s28 [label="SUJET"];
+  s17 -> s29 [label="COMPLEMENT"];
+  s17 -> s30 [label="NOM_PROPRE"];
+  s17 -> s31 [label="GROUPE_NOMINAL"];
+  s17 -> s32 [label="ARTICLE"];
+  s17 -> s33 [label="SUB"];
+  s17 -> s34 [label="PREP"];
+  s17 -> s35 [label="PRONOM"];
+  s32 -> s36 [label="parseur"];
+  s32 -> s37 [label="grammaire"];
+  s32 -> s38 [label="NOM_COMMUN"];
+  s33 -> s1 [label="Billal"];
+  s33 -> s2 [label="Meriam"];
+  s33 -> s3 [label="le"];
+  s33 -> s4 [label="la"];
+  s33 -> s5 [label="toi"];
+  s33 -> s6 [label="moi"];
+  s33 -> s39 [label="PHRASE"];
+  s33 -> s9 [label="SUJET"];
+  s33 -> s10 [label="NOM_PROPRE"];
+  s33 -> s11 [label="GROUPE_NOMINAL"];
+  s33 -> s12 [label="ARTICLE"];
+  s33 -> s13 [label="PRONOM"];
+  s34 -> s21 [label="Billal"];
+  s34 -> s22 [label="Meriam"];
+  s34 -> s3 [label="le"];
+  s34 -> s4 [label="la"];
+  s34 -> s26 [label="toi"];
+  s34 -> s27 [label="moi"];
+  s34 -> s40 [label="SUJET"];
+  s34 -> s30 [label="NOM_PROPRE"];
+  s34 -> s31 [label="GROUPE_NOMINAL"];
+  s34 -> s32 [label="ARTICLE"];
+  s34 -> s35 [label="PRONOM"];
+}

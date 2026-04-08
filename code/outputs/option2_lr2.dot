@@ -1,0 +1,29 @@
+digraph Automaton {
+  rankdir=LR;
+  node [shape=box];
+  s0 [label="I0\nS -> • a A a a , ('$', '$')
+S -> • a B a b , ('$', '$')
+S' -> • S , ('$', '$')"];
+  s1 [label="I1\nA -> • c , ('a', 'a')
+B -> • c , ('a', 'b')
+S -> a • A a a , ('$', '$')
+S -> a • B a b , ('$', '$')"];
+  s2 [label="I2\nS' -> S • , ('$', '$')"];
+  s3 [label="I3\nA -> c • , ('a', 'a')
+B -> c • , ('a', 'b')"];
+  s4 [label="I4\nS -> a A • a a , ('$', '$')"];
+  s5 [label="I5\nS -> a B • a b , ('$', '$')"];
+  s6 [label="I6\nS -> a A a • a , ('$', '$')"];
+  s7 [label="I7\nS -> a B a • b , ('$', '$')"];
+  s8 [label="I8\nS -> a A a a • , ('$', '$')"];
+  s9 [label="I9\nS -> a B a b • , ('$', '$')"];
+  s0 -> s1 [label="a"];
+  s0 -> s2 [label="S"];
+  s1 -> s3 [label="c"];
+  s1 -> s4 [label="A"];
+  s1 -> s5 [label="B"];
+  s4 -> s6 [label="a"];
+  s5 -> s7 [label="a"];
+  s6 -> s8 [label="a"];
+  s7 -> s9 [label="b"];
+}

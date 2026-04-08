@@ -1,0 +1,141 @@
+digraph Automaton {
+  rankdir=LR;
+  node [shape=box];
+  s0 [label="I0\nE -> • E + T
+E -> • T
+E' -> • E
+F -> • ( E )
+F -> • 0
+F -> • 1
+F -> • 2
+F -> • 3
+F -> • 4
+F -> • 5
+F -> • 6
+F -> • 7
+F -> • 8
+F -> • 9
+T -> • F
+T -> • T * F"];
+  s1 [label="I1\nE -> • E + T
+E -> • T
+F -> ( • E )
+F -> • ( E )
+F -> • 0
+F -> • 1
+F -> • 2
+F -> • 3
+F -> • 4
+F -> • 5
+F -> • 6
+F -> • 7
+F -> • 8
+F -> • 9
+T -> • F
+T -> • T * F"];
+  s2 [label="I2\nF -> 0 •"];
+  s3 [label="I3\nF -> 1 •"];
+  s4 [label="I4\nF -> 2 •"];
+  s5 [label="I5\nF -> 3 •"];
+  s6 [label="I6\nF -> 4 •"];
+  s7 [label="I7\nF -> 5 •"];
+  s8 [label="I8\nF -> 6 •"];
+  s9 [label="I9\nF -> 7 •"];
+  s10 [label="I10\nF -> 8 •"];
+  s11 [label="I11\nF -> 9 •"];
+  s12 [label="I12\nE -> E • + T
+E' -> E •"];
+  s13 [label="I13\nE -> T •
+T -> T • * F"];
+  s14 [label="I14\nT -> F •"];
+  s15 [label="I15\nE -> E • + T
+F -> ( E • )"];
+  s16 [label="I16\nE -> E + • T
+F -> • ( E )
+F -> • 0
+F -> • 1
+F -> • 2
+F -> • 3
+F -> • 4
+F -> • 5
+F -> • 6
+F -> • 7
+F -> • 8
+F -> • 9
+T -> • F
+T -> • T * F"];
+  s17 [label="I17\nF -> • ( E )
+F -> • 0
+F -> • 1
+F -> • 2
+F -> • 3
+F -> • 4
+F -> • 5
+F -> • 6
+F -> • 7
+F -> • 8
+F -> • 9
+T -> T * • F"];
+  s18 [label="I18\nF -> ( E ) •"];
+  s19 [label="I19\nE -> E + T •
+T -> T • * F"];
+  s20 [label="I20\nT -> T * F •"];
+  s0 -> s1 [label="("];
+  s0 -> s2 [label="0"];
+  s0 -> s3 [label="1"];
+  s0 -> s4 [label="2"];
+  s0 -> s5 [label="3"];
+  s0 -> s6 [label="4"];
+  s0 -> s7 [label="5"];
+  s0 -> s8 [label="6"];
+  s0 -> s9 [label="7"];
+  s0 -> s10 [label="8"];
+  s0 -> s11 [label="9"];
+  s0 -> s12 [label="E"];
+  s0 -> s13 [label="T"];
+  s0 -> s14 [label="F"];
+  s1 -> s1 [label="("];
+  s1 -> s2 [label="0"];
+  s1 -> s3 [label="1"];
+  s1 -> s4 [label="2"];
+  s1 -> s5 [label="3"];
+  s1 -> s6 [label="4"];
+  s1 -> s7 [label="5"];
+  s1 -> s8 [label="6"];
+  s1 -> s9 [label="7"];
+  s1 -> s10 [label="8"];
+  s1 -> s11 [label="9"];
+  s1 -> s15 [label="E"];
+  s1 -> s13 [label="T"];
+  s1 -> s14 [label="F"];
+  s12 -> s16 [label="+"];
+  s13 -> s17 [label="*"];
+  s15 -> s16 [label="+"];
+  s15 -> s18 [label=")"];
+  s16 -> s1 [label="("];
+  s16 -> s2 [label="0"];
+  s16 -> s3 [label="1"];
+  s16 -> s4 [label="2"];
+  s16 -> s5 [label="3"];
+  s16 -> s6 [label="4"];
+  s16 -> s7 [label="5"];
+  s16 -> s8 [label="6"];
+  s16 -> s9 [label="7"];
+  s16 -> s10 [label="8"];
+  s16 -> s11 [label="9"];
+  s16 -> s19 [label="T"];
+  s16 -> s14 [label="F"];
+  s17 -> s1 [label="("];
+  s17 -> s2 [label="0"];
+  s17 -> s3 [label="1"];
+  s17 -> s4 [label="2"];
+  s17 -> s5 [label="3"];
+  s17 -> s6 [label="4"];
+  s17 -> s7 [label="5"];
+  s17 -> s8 [label="6"];
+  s17 -> s9 [label="7"];
+  s17 -> s10 [label="8"];
+  s17 -> s11 [label="9"];
+  s17 -> s20 [label="F"];
+  s19 -> s17 [label="*"];
+}

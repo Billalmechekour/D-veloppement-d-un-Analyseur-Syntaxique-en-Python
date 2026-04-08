@@ -1,0 +1,17 @@
+digraph ParseTree {
+  rankdir=TB;
+  node [shape=box];
+  n1 [label="S"];
+  n2 [label="a"];
+  n1 -> n2;
+  n3 [label="A"];
+  n4 [label="C"];
+  n5 [label="E"];
+  n6 [label="ε"];
+  n5 -> n6;
+  n4 -> n5;
+  n3 -> n4;
+  n7 [label="a"];
+  n3 -> n7;
+  n1 -> n3;
+}
